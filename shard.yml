@@ -1,0 +1,7 @@
+name: ara5568
+version: 1.0.0
+description: ARA 5568 Guide Artisanal River Fishing water agent (Crystal core, trilingual, local-first)
+authors:
+  - Allyson
+crystal: '>= 1.10.0'
+license: MIT
